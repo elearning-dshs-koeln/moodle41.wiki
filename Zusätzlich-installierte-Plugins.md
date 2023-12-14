@@ -10,8 +10,6 @@
 
 [Studentenordner](https://github.com/academic-moodle-cooperation/moodle-mod_publication.git)
 
-[Zertifikat](https://github.com/markn86/moodle-mod_certificate.git)
-
 [Exaport](https://github.com/gtn/exaport.git)
 
 [Online Umfrage](https://github.com/EPPlugin/moodle-block_onlinesurvey.git)
