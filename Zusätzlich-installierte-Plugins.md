@@ -1,21 +1,41 @@
-https://github.com/moodle-an-hochschulen/moodle-theme_boost_union.git
-https://github.com/moodle-an-hochschulen/moodle-local_boostnavigation.git
-https://github.com/moodle-an-hochschulen/moodle-local_navbarplus.git
-https://github.com/moodle-an-hochschulen/moodle-availability_password.git
-https://github.com/ndunand/moodle-mod_choicegroup.git
-https://github.com/academic-moodle-cooperation/moodle-mod_publication.git
-https://github.com/markn86/moodle-mod_certificate.git
-https://github.com/gtn/exaport.git
-https://github.com/EPPlugin/moodle-block_onlinesurvey.git
-https://github.com/michael-milette/moodle-local_mailtest.git
-https://bitbucket.org/dw8/moodle-format_tiles
-https://github.com/rwthmoodle/moodle-mod_pdfannotator.git
-https://github.com/HaakonME/moodle-booktool_importepub
-https://github.com/mdjnelson/moodle-mod_customcert
-https://github.com/Opencast-Moodle/moodle-tool_opencast
-https://github.com/Opencast-Moodle/moodle-mod_opencast
-https://github.com/Opencast-Moodle/moodle-block_opencast
-https://github.com/Opencast-Moodle/moodle-local_chunkupload
-https://github.com/learnweb/moodle-tool_lifecycle
-https://github.com/FMCorz/moodle-block_xp
-https://github.com/Ghostthinker/moodle-mod_ivs
+[Theme: Boost Union](https://github.com/moodle-an-hochschulen/moodle-theme_boost_union.git)
+
+[Boost Navigation](https://github.com/moodle-an-hochschulen/moodle-local_boostnavigation.git)
+
+[Navbar Plus](https://github.com/moodle-an-hochschulen/moodle-local_navbarplus.git)
+
+[availability_password](https://github.com/moodle-an-hochschulen/moodle-availability_password/tree/MOODLE_401_STABLE)
+
+[Gruppenwahl](https://github.com/ndunand/moodle-mod_choicegroup.git)
+
+[Studentenordner](https://github.com/academic-moodle-cooperation/moodle-mod_publication.git)
+
+[Zertifikat](https://github.com/markn86/moodle-mod_certificate.git)
+
+[Exaport](https://github.com/gtn/exaport.git)
+
+[Online Umfrage](https://github.com/EPPlugin/moodle-block_onlinesurvey.git)
+
+[Mailtest](https://github.com/michael-milette/moodle-local_mailtest.git)
+
+[Kachelformat](https://bitbucket.org/dw8/moodle-format_tiles)
+
+[PDF Annotator](https://github.com/rwthmoodle/moodle-mod_pdfannotator.git)
+
+[Import ePub](https://github.com/HaakonME/moodle-booktool_importepub)
+
+[dynamische Zertifikate](https://github.com/mdjnelson/moodle-mod_customcert)
+
+[Tool Opencast](https://github.com/Opencast-Moodle/moodle-tool_opencast)
+
+[Aktivität Opencast](https://github.com/Opencast-Moodle/moodle-mod_opencast)
+
+[Block Opencast](https://github.com/Opencast-Moodle/moodle-block_opencast)
+
+[gesplitteter Upload (für Opencast)](https://github.com/Opencast-Moodle/moodle-local_chunkupload)
+
+[Tool Lebenszyklus](https://github.com/learnweb/moodle-tool_lifecycle)
+
+[Level Up XP](https://github.com/FMCorz/moodle-block_xp)
+
+[Interactive Video Suite](https://github.com/Ghostthinker/moodle-mod_ivs)
