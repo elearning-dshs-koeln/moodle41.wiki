@@ -39,3 +39,5 @@
 [Level Up XP](https://github.com/FMCorz/moodle-block_xp)
 
 [Interactive Video Suite](https://github.com/Ghostthinker/moodle-mod_ivs)
+
+[H5P](https://github.com/h5p/moodle-mod_hvp)
