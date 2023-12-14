@@ -1,0 +1,21 @@
+https://github.com/moodle-an-hochschulen/moodle-theme_boost_union.git theme/boost_union
+https://github.com/moodle-an-hochschulen/moodle-local_boostnavigation.git local/boostnavigation
+https://github.com/moodle-an-hochschulen/moodle-local_navbarplus.git local/navbarplus
+https://github.com/moodle-an-hochschulen/moodle-availability_password.git availability/condition/password
+https://github.com/ndunand/moodle-mod_choicegroup.git mod/choicegroup
+https://github.com/academic-moodle-cooperation/moodle-mod_publication.git mod/publication
+https://github.com/markn86/moodle-mod_certificate.git mod/certificate
+https://github.com/gtn/exaport.git blocks/exaport
+https://github.com/EPPlugin/moodle-block_onlinesurvey.git blocks/onlinesurvey
+https://github.com/michael-milette/moodle-local_mailtest.git local/mailtest
+https://bitbucket.org/dw8/moodle-format_tiles course/format/tiles
+https://github.com/rwthmoodle/moodle-mod_pdfannotator.git mod/pdfannotator
+https://github.com/HaakonME/moodle-booktool_importepub mod/book/tool/importepub
+https://github.com/mdjnelson/moodle-mod_customcert mod/customcert
+https://github.com/Opencast-Moodle/moodle-tool_opencast admin/tool/opencast
+https://github.com/Opencast-Moodle/moodle-mod_opencast mod/opencast
+https://github.com/Opencast-Moodle/moodle-block_opencast blocks/opencast
+https://github.com/Opencast-Moodle/moodle-local_chunkupload local/chunkupload
+https://github.com/learnweb/moodle-tool_lifecycle admin/tool/lifecycle
+https://github.com/FMCorz/moodle-block_xp blocks/xp
+https://github.com/Ghostthinker/moodle-mod_ivs
