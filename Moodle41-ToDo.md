@@ -8,8 +8,10 @@
 --> neue / alternative Kursübersicht-Blöcke testen! 
 
 ### Anpassen
-1. "Startseite" oben raus (für Nutzer*innen)
-2. Dashboard (umbenennen) vs. Meine Kurse (entweder / oder)
+1. ~~"Startseite" oben raus (für Nutzer*innen)~~
+   gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente
+2. ~~Dashboard (umbenennen) vs. Meine Kurse (entweder / oder)~~
+   gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente
 3. Symbole oben rechts (Haus / Logout) anpassen
 4. Blockleiste (rechts) immer einblenden
 5. "Bearbeiten"-Button farblich anpassen!
