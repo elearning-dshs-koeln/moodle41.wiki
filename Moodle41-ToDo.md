@@ -16,7 +16,8 @@
                 Dashboard -> Meine Startseite  
                 core | myhome  
 3. Symbole oben rechts (Haus / Logout) anpassen
-4. Blockleiste (rechts) immer einblenden
+4. ~~Blockleiste (rechts) immer einblenden~~  
+   Website-Administration -> Darstellung -> Boost Union | Bedienelemente -> Blöcke -> Rechtsseitige Blockleiste auf der Startseite
 5. "Bearbeiten"-Button farblich anpassen!
 6. 85% Breite ?
 7. Abschlussverfolgung ?
