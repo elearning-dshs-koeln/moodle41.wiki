@@ -11,7 +11,10 @@
 1. ~~"Startseite" oben raus (für Nutzer*innen)~~  
    gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente
 2. ~~Dashboard (umbenennen) vs. Meine Kurse (entweder / oder)~~  
-   gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente
+   gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente  
+                und Sprachpaket anpassen (de):  
+                Dashboard -> Meine Startseite  
+                core | myhome  
 3. Symbole oben rechts (Haus / Logout) anpassen
 4. Blockleiste (rechts) immer einblenden
 5. "Bearbeiten"-Button farblich anpassen!
