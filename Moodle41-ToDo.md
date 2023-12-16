@@ -12,9 +12,8 @@
    gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente
 2. ~~Dashboard (umbenennen) vs. Meine Kurse (entweder / oder)~~  
    gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente  
-                und Sprachpaket anpassen (de):  
-                Dashboard -> Meine Startseite  
-                core | myhome  
+                und Sprachpaket anpassen (de: core | myhome ):  
+                Dashboard -> Meine Startseite 
 3. Symbole oben rechts (Haus / Logout) anpassen
 4. ~~Blockleiste (rechts) immer einblenden~~  
    Im Theme Boost Union:     
