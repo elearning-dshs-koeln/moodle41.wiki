@@ -30,7 +30,7 @@
 4. educast / Opencast
 5. Kursformate (insb. Kachelformat)
 6. H5P
-7. Ansicht in verschiedenen Browsern (insbesonder auf mobilen Geräten)
+7. Ansicht in verschiedenen Browsern (insb. auf mobilen Geräten)
 
 ### Vorbereitung
 1. Welche Funktionen sind neu?
