@@ -6,3 +6,5 @@
 * Rechte Blockleiste immer einblenden  
   Website-Administration -> Darstellung -> Boost Union | Bedienelemente -> Blöcke -> Rechtsseitige Blockleiste auf der Startseite  
   (alles auf ja stellen)
+* Rollen "Lehrperson Wartungsmodus" und "Studierende Wartungsmodus" erstellen mit dem Recht "Anmelden im Wartungsmodus"  
+  und Thomas Abel und Marie Röttger da hinzufügen
