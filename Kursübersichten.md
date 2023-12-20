@@ -1,10 +1,8 @@
 My Enrolled Courses: https://moodle.org/plugins/block_my_enrolled_courses 
 
 **Custom Course Menu:** https://moodle.org/plugins/block_custom_course_menu
-für: Moodle 4.0, 4.1, 4.2
-von: Tony Box, Matthew Davidson
-
-
+* für: Moodle 4.0, 4.1, 4.2
+* von: Tony Box, Matthew Davidson
 
 Enhanced Course overview: https://moodle.org/plugins/block_enhanced_myoverview 
 
