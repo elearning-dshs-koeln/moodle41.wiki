@@ -23,7 +23,7 @@
 
 **Filtered course list: **https://moodle.org/plugins/block_filtered_course_list
 * für: Moodle 3.8, 3.9, 3.10, 3.11, 4.0, 4.1, 4.2, 4.3
-* von: Charles Fulton, Kevin Wiliarty, Andrew Zito
+* von: Charles Fulton, Kevin Wiliarty, Andrew Zito - Collaborative Liberal Arts Moodle Project (CLAMP)
 * viele Einstellungsmöglichkeiten über Website-Administration
 * Erster Eindruck: Könnte was sein - Einstellung recht kompliziert
 
