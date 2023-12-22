@@ -2,11 +2,11 @@
 1. Nachricht über Digi-Tools Beginn 2024
 2. Einzelne Infos zu Aktivitäten + Kursformaten an Lehrende (z.B. Grid)
 
-### Kursübersicht
-1. Kurse nicht nach Semester / Kursbereiche sortiert!
-2. Kursbilder ausblenden
---> neue / alternative Kursübersicht-Blöcke testen! 
-
+### Kursübersicht --> Gelöst über: Plugin Filtered course list
+ ~~1. Kurse nicht nach Semester / Kursbereiche sortiert!~~ 
+ ~~2. Kursbilder ausblenden~~ 
+ ~~--> neue / alternative Kursübersicht-Blöcke testen!~~ 
+ 
 ### Anpassen
 1. ~~"Startseite" oben raus (für Nutzer*innen)~~  
    gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente
