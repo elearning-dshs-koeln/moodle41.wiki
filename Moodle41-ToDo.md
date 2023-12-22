@@ -7,18 +7,18 @@
 ~~2. Kursbilder ausblenden -> neue / alternative Kursübersicht-Blöcke testen!~~
  
 ### Anpassen
-1. ~~"Startseite" oben raus (für Nutzer*innen)~~  
-   gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente
-2. ~~Dashboard (umbenennen) vs. Meine Kurse (entweder / oder)~~  
+~~1. "Startseite" oben raus (für Nutzer*innen)~~  
    gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente  
-                und Sprachpaket anpassen (de: core | myhome ):  
-                Dashboard -> Meine Startseite 
-3. ~~Symbole oben rechts (Haus / Logout) anpassen~~ (ggf. nochmal anpassen: Website-Administration -> Darstellung -> Navigationsleiste Plus) 
-4. ~~Blockleiste (rechts) immer einblenden~~  
+~~2. Dashboard (umbenennen) vs. Meine Kurse (entweder / oder)~~  
+   gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente    
+                und Sprachpaket anpassen (de: core | myhome ):    
+                Dashboard -> Meine Startseite   
+~~3. Symbole oben rechts (Haus / Logout) anpassen~~ (ggf. nochmal anpassen: Website-Administration -> Darstellung -> Navigationsleiste Plus)   
+~~4. Blockleiste (rechts) immer einblenden~~  
    Im Theme Boost Union:     
    Website-Administration -> Darstellung -> Boost Union | Bedienelemente -> Blöcke -> Rechtsseitige Blockleiste auf der Startseite
 5. "Bearbeiten"-Button farblich anpassen!
-6. ~~85% Breite~~  
+~~6. 85% Breite~~  
    Im Theme Boost Union:     
    Website-Administration -> Darstellung -> Erscheinungsbild -> Seitenbreite  
 7. Aktivitäten-Icons anpassen  
