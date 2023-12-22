@@ -2,10 +2,9 @@
 1. Nachricht über Digi-Tools Beginn 2024
 2. Einzelne Infos zu Aktivitäten + Kursformaten an Lehrende (z.B. Grid)
 
-### Kursübersicht --> Gelöst über: Plugin Filtered course list
- ~~1. Kurse nicht nach Semester / Kursbereiche sortiert!~~ 
- ~~2. Kursbilder ausblenden~~ 
- ~~--> neue / alternative Kursübersicht-Blöcke testen!~~ 
+### Kursübersicht -> Gelöst über: Plugin Filtered course list
+~~1. Kurse nicht nach Semester / Kursbereiche sortiert!~~  
+~~2. Kursbilder ausblenden -> neue / alternative Kursübersicht-Blöcke testen!~~
  
 ### Anpassen
 1. ~~"Startseite" oben raus (für Nutzer*innen)~~  
@@ -14,14 +13,24 @@
    gelöst über: Website-Administration -> Darstellung -> Boost Union | Bedienelemente  
                 und Sprachpaket anpassen (de: core | myhome ):  
                 Dashboard -> Meine Startseite 
-3. Symbole oben rechts (Haus / Logout) anpassen
+3. ~~Symbole oben rechts (Haus / Logout) anpassen~~ (ggf. nochmal anpassen: Website-Administration -> Darstellung -> Navigationsleiste Plus) 
 4. ~~Blockleiste (rechts) immer einblenden~~  
    Im Theme Boost Union:     
    Website-Administration -> Darstellung -> Boost Union | Bedienelemente -> Blöcke -> Rechtsseitige Blockleiste auf der Startseite
 5. "Bearbeiten"-Button farblich anpassen!
-6. 85% Breite ?
-7. Abschlussverfolgung ?
+6. ~~85% Breite~~  
+   Im Theme Boost Union:     
+   Website-Administration -> Darstellung -> Erscheinungsbild -> Seitenbreite  
+7. Aktivitäten-Icons anpassen  
+8. Aktivitäten-Icons im Kachelformat werden nicht richtig dargestellt 
+9. Schriftfarbe von "unsichtbaren" Aktivitäten anpassen ?
 
+
+### Weitere Anpassungen  
+1. Aktivitäten-Icons in Größe angepasst (über SCSS) -> noch einmal optimieren  
+2. Hintergrund und Schriftfarbe für unsichtbare Themenbereiche geändert (über SCSS)  
+3. Box "Für Teilnehmer/innen verborgen" Hintergrund angepasst(über SCSS) -> noch einmal optimieren
+4. Hintergrundfarben der Aktivitäten-Icons in DSHS-Farben (Im Theme Boost Union: Website-Administration -> Darstellung -> Erscheinungsbild -> Aktivitäten)  
 
 ### Testen
 1. Was können Nutzer*innen sehen?
