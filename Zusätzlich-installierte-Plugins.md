@@ -2,7 +2,7 @@
 
 [Custom Course Menu](https://moodle.org/plugins/block_custom_course_menu)
 
-
+[Filtered course list](https://moodle.org/plugins/block_filtered_course_list)
 
 [Boost Navigation](https://github.com/moodle-an-hochschulen/moodle-local_boostnavigation.git)
 
