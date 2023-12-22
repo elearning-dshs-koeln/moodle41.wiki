@@ -17,7 +17,7 @@
 ~~4. Blockleiste (rechts) immer einblenden~~  
    Im Theme Boost Union:     
    Website-Administration -> Darstellung -> Boost Union | Bedienelemente -> Blöcke -> Rechtsseitige Blockleiste auf der Startseite  
-5. "Bearbeiten"-Button farblich anpassen!  
+~~5. "Bearbeiten"-Button farblich anpassen!~~ -> s. SCSS & https://medium.com/@jamiecarter7/how-to-customise-the-colors-of-bootstrap-toggle-switch-element-d80832624b6c (Denken an: !important;)  
 ~~6. 85% Breite~~  
    Im Theme Boost Union:     
    Website-Administration -> Darstellung -> Erscheinungsbild -> Seitenbreite  
