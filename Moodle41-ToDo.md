@@ -16,7 +16,7 @@
 ~~3. Symbole oben rechts (Haus / Logout) anpassen~~ (ggf. nochmal anpassen: Website-Administration -> Darstellung -> Navigationsleiste Plus)   
 ~~4. Blockleiste (rechts) immer einblenden~~  
    Im Theme Boost Union:     
-   Website-Administration -> Darstellung -> Boost Union | Bedienelemente -> Blöcke -> Rechtsseitige Blockleiste auf der Startseite
+   Website-Administration -> Darstellung -> Boost Union | Bedienelemente -> Blöcke -> Rechtsseitige Blockleiste auf der Startseite  
 5. "Bearbeiten"-Button farblich anpassen!
 ~~6. 85% Breite~~  
    Im Theme Boost Union:     
