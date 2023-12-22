@@ -1,5 +1,9 @@
 [Theme: Boost Union](https://github.com/moodle-an-hochschulen/moodle-theme_boost_union.git)
 
+[Custom Course Menu](https://moodle.org/plugins/block_custom_course_menu)
+
+
+
 [Boost Navigation](https://github.com/moodle-an-hochschulen/moodle-local_boostnavigation.git)
 
 [Navbar Plus](https://github.com/moodle-an-hochschulen/moodle-local_navbarplus.git)
