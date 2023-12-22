@@ -22,7 +22,7 @@
    Im Theme Boost Union:     
    Website-Administration -> Darstellung -> Erscheinungsbild -> Seitenbreite  
 7. Aktivitäten-Icons anpassen  
-8. Aktivitäten-Icons im Kachelformat werden nicht richtig dargestellt 
+8. Aktivitäten-Icons im Kachelformat werden nicht richtig dargestellt   
 9. Schriftfarbe von "unsichtbaren" Aktivitäten anpassen ?
 
 
