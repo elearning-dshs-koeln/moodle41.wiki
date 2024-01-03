@@ -23,7 +23,9 @@
    Website-Administration -> Darstellung -> Erscheinungsbild -> Seitenbreite  
 7. Aktivitäten-Icons anpassen  
 8. Aktivitäten-Icons im Kachelformat werden nicht richtig dargestellt   
-9. Schriftfarbe von "unsichtbaren" Aktivitäten anpassen ?
+9. Schriftfarbe von "unsichtbaren" Aktivitäten anpassen ?  
+10. Meldung "Abschlussverfolgung auf Kursebene eingeschaltet" im Kachelformat ?  
+11. Uploadgröße von Lehrpersonen anpassbar -> nicht gut! 
 
 
 ### Weitere Anpassungen  
