@@ -33,6 +33,8 @@
 2. Hintergrund und Schriftfarbe für unsichtbare Themenbereiche geändert (über SCSS)  
 3. Box "Für Teilnehmer/innen verborgen" Hintergrund angepasst(über SCSS) -> noch einmal optimieren
 4. Hintergrundfarben der Aktivitäten-Icons in DSHS-Farben (Im Theme Boost Union: Website-Administration -> Darstellung -> Erscheinungsbild -> Aktivitäten)  
+5. Unter Website-Administration -> Zusatzoptionen die Option "Abschlussverfolgung aktivieren" (Standard: Ja) deaktiviert  
+6. Unter Website-Administration -> Kurse -> Grundeinstellungen die Option "Abschlussbedingungen anzeigen" (Standard: Ja) deaktiviert  
 
 ### Testen
 1. Was können Nutzer*innen sehen?
