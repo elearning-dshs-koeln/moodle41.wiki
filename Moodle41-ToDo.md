@@ -42,7 +42,7 @@
 8. Icons in Navigationsleiste (oben) ausgefüllt und angepasst (über SCSS)  
 
 ### Testen
-1. Was können Nutzer*innen sehen?
+1. Was können Nutzer*innen sehen?  
 ~~2. Boost oder Boost Union ?~~ -> Boost Union !  
 3. Webex
 4. educast / Opencast
