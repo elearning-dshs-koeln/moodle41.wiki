@@ -21,24 +21,29 @@
 ~~6. 85% Breite~~  
    Im Theme Boost Union:     
    Website-Administration -> Darstellung -> Erscheinungsbild -> Seitenbreite  
-7. Aktivitäten-Icons anpassen  
-8. Aktivitäten-Icons im Kachelformat werden nicht richtig dargestellt   
+~~7. Aktivitäten-Icons anpassen~~ 
+-> s. SCSS & https://codepen.io/sosuke/pen/Pjoqqp (Infos zur Farbberechnung)  
+~~8. Aktivitäten-Icons im Kachelformat werden nicht richtig dargestellt~~  
+-> im SCSS vom Plugin Kachelformat (Kursformate / Kachelformat / Sonstiges)  
 9. Schriftfarbe von "unsichtbaren" Aktivitäten anpassen ?  
 10. Meldung "Abschlussverfolgung auf Kursebene eingeschaltet" im Kachelformat ?  
-11. Uploadgröße von Lehrpersonen anpassbar -> nicht gut! 
+~~11. Uploadgröße von Lehrpersonen anpassbar~~ -> über Administration / Sicherheit / Sicherheitseinstellungen  
+12. Aktivitäten-Icon "PDF" anpassen
 
 
 ### Weitere Anpassungen  
-1. Aktivitäten-Icons in Größe angepasst (über SCSS) -> noch einmal optimieren  
+1. Aktivitäten-Icons in Größe angepasst (über SCSS) ~~-> noch einmal optimieren~~  
 2. Hintergrund und Schriftfarbe für unsichtbare Themenbereiche geändert (über SCSS)  
-3. Box "Für Teilnehmer/innen verborgen" Hintergrund angepasst(über SCSS) -> noch einmal optimieren
-4. Hintergrundfarben der Aktivitäten-Icons in DSHS-Farben (Im Theme Boost Union: Website-Administration -> Darstellung -> Erscheinungsbild -> Aktivitäten)  
+3. Box "Für Teilnehmer/innen verborgen" Hintergrund angepasst(über SCSS) ~~-> noch einmal optimieren~~
+4. ~~Hintergrundfarben der Aktivitäten-Icons in DSHS-Farben (Im Theme Boost Union: Website-Administration -> Darstellung -> Erscheinungsbild -> Aktivitäten)~~ -> noch einmal angepasst / invertiert  
 5. Unter Website-Administration -> Zusatzoptionen die Option "Abschlussverfolgung aktivieren" (Standard: Ja) deaktiviert  
 6. Unter Website-Administration -> Kurse -> Grundeinstellungen die Option "Abschlussbedingungen anzeigen" (Standard: Ja) deaktiviert  
+7. "Doktorhut"-Icons in Kursübersicht durch "Minus" ersetzt (über SCSS)  
+8. Icons in Navigationsleiste (oben) ausgefüllt und angepasst (über SCSS)  
 
 ### Testen
 1. Was können Nutzer*innen sehen?
-2. Boost oder Boost Union ?
+~~2. Boost oder Boost Union ?~~ -> Boost Union !  
 3. Webex
 4. educast / Opencast
 5. Kursformate (insb. Kachelformat)
