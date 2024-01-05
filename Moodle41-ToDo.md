@@ -28,7 +28,8 @@
 9. Schriftfarbe von "unsichtbaren" Aktivitäten anpassen ?  
 10. Meldung "Abschlussverfolgung auf Kursebene eingeschaltet" im Kachelformat ?  
 ~~11. Uploadgröße von Lehrpersonen anpassbar~~ -> über Administration / Sicherheit / Sicherheitseinstellungen  
-12. Aktivitäten-Icon "PDF" anpassen
+~~12. Aktivitäten-Icon "PDF" anpassen~~ -> über SCSS gelöst  
+13. "Begrüßungshand" entfernen
 
 
 ### Weitere Anpassungen  
