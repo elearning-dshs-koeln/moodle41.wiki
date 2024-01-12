@@ -31,9 +31,8 @@
 ~~12. Aktivitäten-Icon "PDF" anpassen~~ -> über SCSS gelöst  
 ~~13. "Begrüßungshand" entfernen~~  
     gelöst über Sprachpaketanpassung bei core|moodle.php mit Text-ID: welcomeback  
-    und Eintrag: Hallo, {$a->firstname} {$a->lastname}! für de und  
-                 Hi, {$a->firstname}! für en
-
+    und Eintrag: "Hallo, {$a->firstname} {$a->lastname}!" für de und  
+                 "Hi, {$a->firstname}!" für en
 
 ### Weitere Anpassungen  
 1. Aktivitäten-Icons in Größe angepasst (über SCSS) ~~-> noch einmal optimieren~~  
