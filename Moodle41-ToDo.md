@@ -29,7 +29,10 @@
 10. Meldung "Abschlussverfolgung auf Kursebene eingeschaltet" im Kachelformat ?  
 ~~11. Uploadgröße von Lehrpersonen anpassbar~~ -> über Administration / Sicherheit / Sicherheitseinstellungen  
 ~~12. Aktivitäten-Icon "PDF" anpassen~~ -> über SCSS gelöst  
-13. "Begrüßungshand" entfernen
+--13. "Begrüßungshand" entfernen--  
+    gelöst über Sprachpaketanpassung bei core|moodle.php mit Text-ID: welcomeback  
+    und Eintrag: Hallo, {$a->firstname} {$a->lastname}! für de und  
+                 Hi, {$a->firstname}! für en
 
 
 ### Weitere Anpassungen  
