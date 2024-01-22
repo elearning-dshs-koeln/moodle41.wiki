@@ -52,7 +52,8 @@
 5. Kursformate (insb. Kachelformat)
 6. H5P
 7. Ansicht in verschiedenen Browsern (insb. auf mobilen Geräten)
-
+8. Systemnachrichten  
+   (insb. Systemnachricht bei neuem Login)
 ### Vorbereitung
 1. Welche Funktionen sind neu?
 2. Welche E-Days wird es geben?
