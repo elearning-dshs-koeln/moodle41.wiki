@@ -46,7 +46,7 @@
 
 ### Testen
 1. Was können Nutzer*innen sehen?  
-~~2. Boost oder Boost Union ?~~ -> Boost Union !  
+2. ~~Boost oder Boost Union ?~~ -> Boost Union !  
 3. Webex
 4. educast / Opencast
 5. Kursformate (insb. Kachelformat)
