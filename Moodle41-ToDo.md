@@ -52,7 +52,8 @@
 5. Kursformate (insb. Kachelformat)
 6. H5P
 7. Ansicht in verschiedenen Browsern (insb. auf mobilen Geräten)
-8. Systemnachrichten | Website-Administration -> Mitteilungen -> Einstellungen für Systemnachrichten
+8. Systemnachrichten  
+   Website-Administration -> Mitteilungen -> Einstellungen für Systemnachrichten  
    (insb. Systemnachricht bei neuem Login)  
 
 ### Vorbereitung
