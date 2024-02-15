@@ -1,4 +1,4 @@
-#00519c
+DSHS Blau: #00519c
 
 ![Logo Blau](https://moodle2.dshs-koeln.de/logo-blau.svg)  
 <span style="background-color:blue;">
