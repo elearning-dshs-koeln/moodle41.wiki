@@ -43,6 +43,8 @@
 6. Unter Website-Administration -> Kurse -> Grundeinstellungen die Option "Abschlussbedingungen anzeigen" (Standard: Ja) deaktiviert  
 7. "Doktorhut"-Icons in Kursübersicht durch "Minus" ersetzt (über SCSS)  
 8. Icons in Navigationsleiste (oben) ausgefüllt und angepasst (über SCSS)  
+9. Im Sprachpaket "Thema hinzufügen" in "+ Abschnitt hinzufügen" geändert  
+10. Unter Website-Administration -> Darstellung -> Boost Union -> Funktionalität -> Hinweis bei Rollenwechsel anzeigen & -> Hinweis in verborgenen Kursen anzeigen auf "Ja" gestellt
 
 ### Testen
 1. Was können Nutzer*innen sehen?  
