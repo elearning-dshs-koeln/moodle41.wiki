@@ -56,7 +56,7 @@
    Website-Administration -> Mitteilungen -> Einstellungen für Systemnachrichten  
    (insb. Systemnachricht bei neuem Login)  
 
-Moodle 4.1 Testgruppe Feedback To Do:
+### Moodle 4.1 Testgruppe Feedback To Do:
 1) Position / Darstellung „Neue Themen“ (Nennungen: II)  
 - Position und die Darstellung, um neue „Themen“ anzulegen nicht optimal. Früher hieß es glaube ich auch „Abschnitt“. Den Begriff finde ich glaube ich auch passender. Zumal er auch angezeigt wird, wenn man dann ein neues „Thema“ anlegt. Hier würde ich mir glaube ich aber auch irgendetwas wie ein „PLUS“ wünschen, damit man es direkt findet. Ich finde allerdings super, dass man jetzt alle Themen einklappen kann. Ich weiß nicht, ob man das schon vorher konnte. Hier würde ich mir allerdings auch einen Button wünschen, um ein neues Thema anzulegen.  
 - Besteht die Möglichkeit aus Benutzer*innenperspektive das Anlegen von Aktivitäten/Material am Anfang vom Abschnitt zu legen. Für mich ist es komisch, wenn dies am Ende ist, aber kann auch nur subjektiv sein. Wäre nett, wenn man nicht an 10 Dokumenten vorbeiscrollen muss, um eine Datei im Bereich anzufügen.   
