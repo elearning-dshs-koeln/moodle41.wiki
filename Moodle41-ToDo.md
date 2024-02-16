@@ -1,6 +1,6 @@
 ### Infos
-1. Nachricht über Digi-Tools Beginn 2024
-2. Einzelne Infos zu Aktivitäten + Kursformaten an Lehrende (z.B. Grid)
+~~ 1. Nachricht über Digi-Tools Beginn 2024`
+~~ 2. Einzelne Infos zu Aktivitäten + Kursformaten an Lehrende (z.B. Grid)~~ 
 
 ### Kursübersicht -> Gelöst über: Plugin Filtered course list
 ~~1. Kurse nicht nach Semester / Kursbereiche sortiert!~~  
