@@ -62,7 +62,7 @@
 - Besteht die Möglichkeit aus Benutzer*innenperspektive das Anlegen von Aktivitäten/Material am Anfang vom Abschnitt zu legen. Für mich ist es komisch, wenn dies am Ende ist, aber kann auch nur subjektiv sein. Wäre nett, wenn man nicht an 10 Dokumenten vorbeiscrollen muss, um eine Datei im Bereich anzufügen.   
 2) Unter Reiter Teilnehmer*innen: Alle / mehr Teilnehmer (min. 30) einblenden + Suche  
 3) Darstellung von Videos und H5P  
-4) Farbe vom Bearbeiten-Button umstellen (Nennungen: II)  
+~~4) Farbe vom Bearbeiten-Button umstellen (Nennungen: II)~~ 
 5) Bereich / Spacing für Dateien zu groß (nehmen zu viel Platz ein)  
 6) Block-Leiste (rechts) nicht ausblendbar machen   
 7) Kursindex (links) anpassbar ?  
