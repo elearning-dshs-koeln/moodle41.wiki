@@ -64,7 +64,7 @@
 3. Darstellung von Videos und H5P  
 4. ~~Farbe vom Bearbeiten-Button umstellen (Nennungen: II)~~ 
 5. Bereich / Spacing für Dateien zu groß (nehmen zu viel Platz ein)  
-6. Block-Leiste (rechts) nicht ausblendbar machen   
+6. ~~Block-Leiste (rechts) nicht ausblendbar machen~~ --> rechts und links (Kursindex) nicht ausblendbar     
 7. Kursindex (links) anpassbar ?  
 
 
