@@ -63,7 +63,7 @@
 - Position und die Darstellung, um neue „Themen“ anzulegen nicht optimal. ~~Früher hieß es glaube ich auch „Abschnitt“. Den Begriff finde ich glaube ich auch passender. Zumal er auch angezeigt wird, wenn man dann ein neues „Thema“ anlegt. Hier würde ich mir glaube ich aber auch irgendetwas wie ein „PLUS“ wünschen, damit man es direkt findet.~~  
 - Besteht die Möglichkeit aus Benutzer*innenperspektive das Anlegen von Aktivitäten/Material am Anfang vom Abschnitt zu legen. Für mich ist es komisch, wenn dies am Ende ist, aber kann auch nur subjektiv sein. Wäre nett, wenn man nicht an 10 Dokumenten vorbeiscrollen muss, um eine Datei im Bereich anzufügen.   
 2. Unter Reiter Teilnehmer*innen: Alle / mehr Teilnehmer (min. 30) einblenden + Suche  
-3. Darstellung von Videos und H5P  
+3. Darstellung von Videos ~~und H5P~~ --> Größe von H5P-Inhalten über SCSS angepasst (nochmal überprüfen?)    
 4. ~~Farbe vom Bearbeiten-Button umstellen (Nennungen: II)~~ 
 5. Bereich / Spacing für Dateien zu groß (nehmen zu viel Platz ein)  
 6. ~~Block-Leiste (rechts) nicht ausblendbar machen~~ --> rechts und links (Kursindex) nicht ausblendbar     
