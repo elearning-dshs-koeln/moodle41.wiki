@@ -10,8 +10,8 @@
    alle weitern Schritte beziehen sich auf das alte Test- bzw. neue Livesystem
 9. in Datei "moodle41-neue-db" in Zeile 55 den Befehl zum Umbenennen deaktivieren!
    (sudo -u www-data php /var/www/moodle/admin/tool/replace/cli/replace.php --search=//elearning.dshs-koeln.de --replace=//moodle2.dshs-koeln.de --non-interactive --shorten)
-10. in moodle config.php:
-    $CFG->wwwroot  "moodle2" durch "elearning" ersetzen
+10. in moodle config.php:  
+    $CFG->wwwroot  "moodle2" durch "elearning" ersetzen  
     $CFG->noemailever auf "false" setzen (ganz unten)
 11. moodle41-neue-db ausführen
 12. Testen Testen Testen
