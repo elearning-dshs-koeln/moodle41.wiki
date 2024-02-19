@@ -1,6 +1,6 @@
 ### Infos
-~~ 1. Nachricht über Digi-Tools Beginn 2024`
-~~ 2. Einzelne Infos zu Aktivitäten + Kursformaten an Lehrende (z.B. Grid)~~ 
+~~1. Nachricht über Digi-Tools Beginn 2024~~ 
+~~2. Einzelne Infos zu Aktivitäten + Kursformaten an Lehrende (z.B. Grid)~~ 
 
 ### Kursübersicht -> Gelöst über: Plugin Filtered course list
 ~~1. Kurse nicht nach Semester / Kursbereiche sortiert!~~  
@@ -49,10 +49,10 @@
 ### Testen
 1. Was können Nutzer*innen sehen?  
 2. ~~Boost oder Boost Union ?~~ -> Boost Union !  
-3. Webex
+3. ~~Webex~~
 4. educast / Opencast
 5. Kursformate (insb. Kachelformat)
-6. H5P
+6. ~~H5P~~
 7. Ansicht in verschiedenen Browsern (insb. auf mobilen Geräten)
 8. Systemnachrichten  
    Website-Administration -> Mitteilungen -> Einstellungen für Systemnachrichten  
@@ -71,6 +71,6 @@
 
 
 ### Vorbereitung
-1. Welche Funktionen sind neu?
-2. Welche E-Days wird es geben?
-3. Was müssen die Lehrenden / Studierenden wissen?
+~~1. Welche Funktionen sind neu?~~
+~~2. Welche E-Days wird es geben?~~
+~~3. Was müssen die Lehrenden / Studierenden wissen?~~
