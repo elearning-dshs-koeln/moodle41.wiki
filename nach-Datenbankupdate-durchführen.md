@@ -1,7 +1,7 @@
+* in Website-Administration->Plugins->
 * ~~Dashboard für alle anpassen (Kalender weg und gefilterte Kursliste hinzu)~~
 * ~~Sprachpaket anpassen (de: core | myhome):~~  
   ~~Dashboard -> Meine Startseite~~
-* in Website-Administration->Plugins->
 * ~~"Meine Kurse" und "Startseite" ausblenden~~  
    ~~Website-Administration -> Darstellung -> Boost Union | Bedienelemente~~
 * ~~Rechte Blockleiste immer einblenden~~  
