@@ -1,4 +1,4 @@
-~~### Infos~~  
+### Infos 
 ~~1. Nachricht über Digi-Tools Beginn 2024~~   
 ~~2. Einzelne Infos zu Aktivitäten + Kursformaten an Lehrende (z.B. Grid)~~ 
 
@@ -70,7 +70,7 @@
 7. Kursindex (links) anpassbar ? --> nichts gefunden 
 
 
-~~### Vorbereitung~~  
+### Vorbereitung  
 ~~1. Welche Funktionen sind neu?~~  
 ~~2. Welche E-Days wird es geben?~~  
 ~~3. Was müssen die Lehrenden / Studierenden wissen?~~  
