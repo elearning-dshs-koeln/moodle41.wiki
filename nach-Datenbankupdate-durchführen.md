@@ -1,5 +1,5 @@
-* in Website-Administration->Plugins->Fragensammlungsplugins->Fragensammlungsplugins verwalten
-  Fragen verschlagworten -> deaktivieren
+* in Website-Administration->Plugins->Fragensammlungsplugins->Fragensammlungsplugins verwalten  
+    Fragen verschlagworten -> deaktivieren
 * ~~Dashboard für alle anpassen (Kalender weg und gefilterte Kursliste hinzu)~~
 * ~~Sprachpaket anpassen (de: core | myhome):~~  
   ~~Dashboard -> Meine Startseite~~
