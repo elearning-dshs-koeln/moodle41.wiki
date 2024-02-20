@@ -44,7 +44,14 @@
 7. "Doktorhut"-Icons in Kursübersicht durch "Minus" ersetzt (über SCSS)  
 8. Icons in Navigationsleiste (oben) ausgefüllt und angepasst (über SCSS)  
 9. Im Sprachpaket "Thema hinzufügen" in "+ Abschnitt hinzufügen" geändert  
-10. Unter Website-Administration -> Darstellung -> Boost Union -> Funktionalität -> Hinweis bei Rollenwechsel anzeigen & -> Hinweis in verborgenen Kursen anzeigen auf "Ja" gestellt
+10. Unter Website-Administration -> Darstellung -> Boost Union -> Funktionalität -> Hinweis bei Rollenwechsel anzeigen & -> Hinweis in verborgenen Kursen anzeigen auf "Ja" gestellt  
+11. Haken weg bei: Administration -> Kurse -> Sicherung -> Einstellungen für die Sicherung -> Kalender einbeziehen  
+12. Haken weg bei: Administration -> Kurse -> Sicherung -> Einstellungen für den Import -> Kalender einbeziehen  
+13. Haken weg bei: Administration -> Kurse -> Sicherung -> Automatische Sicherungen -> Kalender einbeziehen  
+14. Haken weg bei: Administration -> Darstellung -> Kalender -> Kalender-Export aktivieren  
+15. Haken weg bei: Administration -> Darstellung -> Kalender -> Eigenen Datumsbereich beim Kalenderexport aktivieren  
+16. Administration -> Darstellung -> Boost Union-> Inhalt -> Fußbereich -> Suppress 'Services and support' link: Ja  
+17. Administration -> Darstellung -> Boost Union-> Inhalt -> Fußbereich -> Suppress footer output by plugin 'Schutz personenbezogener Daten': Ja  
 
 ### Testen
 1. Was können Nutzer*innen sehen?  
