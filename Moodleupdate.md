@@ -14,7 +14,7 @@
    (sudo -u www-data php /var/www/moodle/admin/tool/replace/cli/replace.php --search=//elearning.dshs-koeln.de --replace=//moodle2.dshs-koeln.de --non-interactive --shorten)
 11. in moodle config.php:  
     $CFG->wwwroot  "moodle2" durch "elearning" ersetzen  
-    $CFG->noemailever auf "false" setzen (ganz unten)
+    ~~$CFG->noemailever auskommentieren (ganz unten)~~
 12. moodle41-neue-db ausführen
 13. cron wieder starten/aktivieren (systemctl start cron;systemctl enable cron)
 13. Testen Testen Testen
