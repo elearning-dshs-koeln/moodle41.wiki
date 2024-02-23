@@ -1,6 +1,9 @@
+* Startseite anpassen  
+  in Website-Administration->Darstellung->Boost Union->Inhalt->Slider  
+  die 6 Slider neu hochladen.  
+  Sie befinden sich im Dialog "Dateiauswahl" bei "website" (slide1.. bis slide6..)
 * in Website-Administration->Plugins->Fragensammlungsplugins->Fragensammlungsplugins verwalten  
     Fragen verschlagworten -> deaktivieren  
-* Startseite anpassen  
 * ~~Dashboard für alle anpassen (Kalender weg und gefilterte Kursliste hinzu)~~
 * ~~Sprachpaket anpassen (de: core | myhome):~~  
   ~~Dashboard -> Meine Startseite~~
