@@ -1,5 +1,6 @@
-* Startseite anpassen
-  Sicherung für Startseite wiederherstellen. (Verwaltung->Startseite bearbeiten)
+* Startseite anpassen  
+  Sicherung für Startseite wiederherstellen. (Verwaltung->Startseite bearbeiten)  
+  Datei "**moodle_4.1-startseite.mbz**" im Dialog "Dateiauswahl" bei "website"  
   in Website-Administration->Darstellung->Boost Union->Inhalt->Slider  
   die 6 Slider neu hochladen.  
   Sie befinden sich im Dialog "Dateiauswahl" bei "website" (slide1.. bis slide6..)
