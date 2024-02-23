@@ -1,4 +1,5 @@
-* Startseite anpassen  
+* Startseite anpassen
+  Sicherung für Startseite wiederherstellen. (Verwaltung->Startseite bearbeiten)
   in Website-Administration->Darstellung->Boost Union->Inhalt->Slider  
   die 6 Slider neu hochladen.  
   Sie befinden sich im Dialog "Dateiauswahl" bei "website" (slide1.. bis slide6..)
