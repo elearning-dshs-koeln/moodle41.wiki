@@ -17,7 +17,15 @@
     $CFG->wwwroot  "moodle2" durch "elearning" ersetzen  
     ~~$CFG->noemailever auskommentieren (ganz unten)~~
 12. moodle41-neue-db ausführen
-13. cron wieder starten/aktivieren (systemctl start cron;systemctl enable cron)
-13. Testen Testen Testen
-14. Wartungsmodus deaktivieren
-15. Hoffen das alles funktioniert
+13. in Website-Administration->Darstellung->Boost Union->Inhalt->Slider  
+    die 6 Slider neu hochladen.  
+    Sie befinden sich im Dialog "Dateiauswahl" bei "website" (slide1.. bis slide6..)  
+14. Startseite wiederherstellen  
+    Sicherung für Startseite wiederherstellen. (Verwaltung->Startseite bearbeiten)  
+    Datei "moodle_4.1-startseite.mbz" im Dialog "Dateiauswahl" bei "website"  
+15. in Website-Administration->Plugins->Fragensammlungsplugins->Fragensammlungsplugins verwalten  
+    Fragen verschlagworten -> deaktivieren  
+16. cron wieder starten/aktivieren (systemctl start cron;systemctl enable cron)
+17. Testen Testen Testen
+18. Wartungsmodus deaktivieren
+19. Hoffen das alles funktioniert
