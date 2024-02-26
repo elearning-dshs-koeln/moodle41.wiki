@@ -28,5 +28,5 @@
     ~~Fragen verschlagworten -> deaktivieren~~  
 16. ~~cron wieder starten/aktivieren (systemctl start cron;systemctl enable cron)~~
 17. ~~Testen Testen Testen~~
-18. Wartungsmodus deaktivieren
+18. ~~Wartungsmodus deaktivieren~~
 19. Hoffen das alles funktioniert
