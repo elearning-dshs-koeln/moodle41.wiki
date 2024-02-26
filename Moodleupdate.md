@@ -26,7 +26,7 @@
     ~~Datei "moodle_4.1-startseite.mbz" im Dialog "Dateiauswahl" bei "website"~~  
 15. ~~in Website-Administration->Plugins->Fragensammlungsplugins->Fragensammlungsplugins verwalten~~  
     ~~Fragen verschlagworten -> deaktivieren~~  
-16. cron wieder starten/aktivieren (systemctl start cron;systemctl enable cron)
-17. Testen Testen Testen
+16. ~~cron wieder starten/aktivieren (systemctl start cron;systemctl enable cron)~~
+17. ~~Testen Testen Testen~~
 18. Wartungsmodus deaktivieren
 19. Hoffen das alles funktioniert
