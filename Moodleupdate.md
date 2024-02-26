@@ -7,15 +7,16 @@
    ~~(nach jedem Plugin was eine Änderung enthält in Moolde neu anmelden um Updateprozess fertig zu stellen)~~
 7. ~~IP's tauschen zwischen Live- und Testsystem (/etc/netplan)~~ 
    ~~(in /etc/hosts auf beiden Systemen 12 und 14 bzw. moodletest und moodlelive tauschen)~~
-8. Livesystem ausschalten
-9. Testsystem neu starten
-   nach dem Start ist das alte Testsystem nun das Livesystem und erst mal das einzige Moodle das an ist.
-   alle weitern Schritte beziehen sich auf das alte Test- bzw. neue Livesystem
-10. in Datei "moodle41-neue-db" in Zeile 55 den Befehl zum Umbenennen deaktivieren!
-   (sudo -u www-data php /var/www/moodle/admin/tool/replace/cli/replace.php --search=//elearning.dshs-koeln.de --replace=//moodle2.dshs-koeln.de --non-interactive --shorten)
-11. in moodle config.php:  
-    $CFG->wwwroot  "moodle2" durch "elearning" ersetzen  
+8. ~~Livesystem ausschalten~~
+9. ~~Testsystem neu starten~~
+   ~~nach dem Start ist das alte Testsystem nun das Livesystem und erst mal das einzige Moodle das an ist.~~
+   ~~alle weitern Schritte beziehen sich auf das alte Test- bzw. neue Livesystem~~
+10. ~~in Datei "moodle41-neue-db" in Zeile 55 den Befehl zum Umbenennen deaktivieren!~~
+   ~~(sudo -u www-data php /var/www/moodle/admin/tool/replace/cli/replace.php --search=//elearning.dshs-koeln.de --replace=//moodle2.dshs-koeln.de --non-interactive --shorten)~~
+11. ~~in moodle config.php:~~  
+    ~~$CFG->wwwroot  "moodle2" durch "elearning" ersetzen~~  
     ~~$CFG->noemailever auskommentieren (ganz unten)~~
+    ~~nginx config anpassen~~
 12. moodle41-neue-db ausführen
 13. in Website-Administration->Darstellung->Boost Union->Inhalt->Slider  
     die 6 Slider neu hochladen.  
