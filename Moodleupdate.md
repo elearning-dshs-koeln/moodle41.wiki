@@ -16,7 +16,7 @@
 11. ~~in moodle config.php:~~  
     ~~$CFG->wwwroot  "moodle2" durch "elearning" ersetzen~~  
     ~~$CFG->noemailever auskommentieren (ganz unten)~~
-    ~~nginx config anpassen~~
+    ~~nginx config anpassen und nginx neu starten~~
 12. moodle41-neue-db ausführen
 13. in Website-Administration->Darstellung->Boost Union->Inhalt->Slider  
     die 6 Slider neu hochladen.  
