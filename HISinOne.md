@@ -1,14 +1,13 @@
 Datenübernahme von HISinOne nach Moodle über Webservices und dem Plugin "externe Datenbank".
 
 Der Zugriff auf die Myspoho-Webservices von Moodle Test erfolgt unter Linux mit diesem Bashscript: [/usr/local/bin/his](https://github.com/elearning-dshs-koeln/moodle41/blob/main/his)  
-folgende Webservices und Funktionen aus HISinOne werden dabei benutzt:  
-(Zur Erstellung einer Übersetzungstabelle zwischen PersonId aus HIS und DSHS-ID für die externe Datenbank)
-Die DSHS-ID ist an der DSHS das zentrale Merkmal für due Identifizierung der MItarbeiter/Studierenden
-* AccountService findAccount
-* StudentService findStudent
-
+hierbei wird eine Datei request.xml erzeugt und an den Webservice von HISinOne gesendet. Als Antwort kommt eine Datei response.xml zurück.  
+z.B. his StudentService readStudentWithCoursesOfStudyByPersonId "personId:50095" würde dieses request.xml erzeugen und bekommt dieses response zurück. 
+  
 In unserem Moodle werden einige Kurse (Teamräume) mit Teilnehmern aus den Studiengängen gefüllt.
 Zur Ermittlung der Studiengänge der Studierenden werden diese Webservices genutzt:
+* AccountService findAccount
+* StudentService findStudent
 * CourseOfStudyService findCourseOfStudy
 * StudentService findStudent61
 * StudentService readStudentWithCoursesOfStudyByPersonId
