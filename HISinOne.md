@@ -24,6 +24,9 @@ Die Tabellen besitzen diese Felder:
 * vaview:id,kursname,dtxt
 * blgview:id,kursname,dshs_id,role
 kursname ist der Moodlekurzname des Kurses und dtxt der vollständige Kursname  
-Nach der Aktualisierung der externen Datenbank wird die Synchronisation nach Moodle durch update der Tabelle mdl_task_scheduled mit der entsprechenden Zeit für de Task \enrol_database\task\sync_enrolments gestartet.  
   
-Der gesamten Prozess der Datenaufbereitung aus HISinOne für das Plugin "externe Datenbank" in Moodle wird täglich morgens durchgeführt und dauert aktuell ca. 40 Minuten für das aktuelle Semester.
+Der gesamten Prozess der Datenaufbereitung aus HISinOne für das Plugin "externe Datenbank" in Moodle wird täglich morgens durchgeführt und dauert aktuell ca. 40 Minuten für das aktuelle Semester.  
+Im 2. Schritt werden dann die sql-Dateien für den Import in die externe Datenbank erzeugt und importiert.  
+Nach der Aktualisierung der externen Datenbank wird die Synchronisation nach Moodle durch update der Tabelle mdl_task_scheduled mit der entsprechenden Zeit für de Task \enrol_database\task\sync_enrolments gestartet.  
+
+
