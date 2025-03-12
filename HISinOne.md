@@ -22,8 +22,8 @@ Die semesterabhängigen Kurse mit deren Belegung liefern die folgenden Webservic
 Die externe Datenbank selbst ist eine Mariadb mit den beiden Tabellen blgview (Kursbelegungstabelle) und vaview (semesterabhängige Kurse)
 Die Tabellen besitzen diese Felder:
 * vaview:id,kursname,dtxt
-* blgview:id,kursname,dshs_id,role
-kursname ist der Moodlekurzname des Kurses und dtxt der vollständige Kursname  
+* blgview:id,kursname,dshs_id,role  
+kursname ist der Moodlekurzname des Kurses und  dtxt der vollständige Kursname  
   
 Der gesamten Prozess der Datenaufbereitung aus HISinOne für das Plugin "externe Datenbank" in Moodle wird täglich morgens durchgeführt und dauert aktuell ca. 20 Minuten für das aktuelle Semester.  
 Im 2. Schritt werden dann die sql-Dateien für den Import in die externe Datenbank erzeugt und importiert.  
