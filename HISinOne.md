@@ -24,7 +24,8 @@ Die Tabellen besitzen diese Felder:
 * vaview:id,kursname,dtxt
 * blgview:id,kursname,dshs_id,role  
 (kursname ist der Moodlekurzname des Kurses und  
-dtxt der vollständige Kursname)  
+dtxt der vollständige Kursname  
+role ist die Rolle im Kurs hier editingteacher oder student)  
   
 Der gesamten Prozess der Datenaufbereitung aus HISinOne für das Plugin "externe Datenbank" in Moodle wird täglich morgens durchgeführt und dauert aktuell ca. 20 Minuten für das aktuelle Semester.  
 Im 2. Schritt werden dann die sql-Dateien für den Import in die externe Datenbank erzeugt und importiert.  
