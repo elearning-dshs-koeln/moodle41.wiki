@@ -28,6 +28,6 @@ dtxt der vollständige Kursname)
   
 Der gesamten Prozess der Datenaufbereitung aus HISinOne für das Plugin "externe Datenbank" in Moodle wird täglich morgens durchgeführt und dauert aktuell ca. 20 Minuten für das aktuelle Semester.  
 Im 2. Schritt werden dann die sql-Dateien für den Import in die externe Datenbank erzeugt und importiert.  
-Nach der Aktualisierung der externen Datenbank wird die Synchronisation nach Moodle durch update der Tabelle mdl_task_scheduled mit der entsprechenden Zeit für de Task \enrol_database\task\sync_enrolments gestartet.  
+Nach der Aktualisierung der externen Datenbank wird die Synchronisation nach Moodle durch update der Tabelle mdl_task_scheduled mit der entsprechenden Zeit für den Task \enrol_database\task\sync_enrolments gestartet.  
 
 
