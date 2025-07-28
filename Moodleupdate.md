@@ -1,6 +1,6 @@
 1. Live- und Testsystem in den Wartungsmodus
 2. cron auf beiden Systemen anhalten/deaktivieren (systemctl stop cron;systemctl disable cron)
-3. Datenbankdump im Livesystem und Dump ins Testsystem kopieren
+3. Datenbankdump im Livesystem ( moodle41-aktuellen-stand-sichern ) und Dump ins Testsystem kopieren
 4. Sync des Moodledata Verzeichnisses vom Live- zum Testsystem
 5. im Testsystem "moodle45-aktuellen-stand-sichern"
 6. im Testsystem "moodle405-plugins-git-pull" ausführen  
