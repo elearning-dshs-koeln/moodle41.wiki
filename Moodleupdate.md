@@ -3,8 +3,9 @@
 3. Datenbankdump im Livesystem und Dump ins Testsystem kopieren
 4. Sync des Moodledata Verzeichnisses vom Live- zum Testsystem
 5. im Testsystem "moodle45-aktuellen-stand-sichern"
-6. im Testsystem "git pull" für Moodle und "moodle41-plugins-git-pull" ausführen  
-   (nach jedem Plugin was eine Änderung enthält in Moolde neu anmelden um Updateprozess fertig zu stellen)
+6. im Testsystem "moodle405-plugins-git-pull" ausführen  
+--6. im Testsystem "git pull" für Moodle und "moodle41-plugins-git-pull" ausführen--  
+   --(nach jedem Plugin was eine Änderung enthält in Moolde neu anmelden um Updateprozess fertig zu stellen)--
 7. IP's tauschen zwischen Live- und Testsystem (/etc/netplan) 
    (in /etc/hosts auf beiden Systemen 12 und 14 bzw. moodletest und moodlelive tauschen)
 8. Livesystem ausschalten
