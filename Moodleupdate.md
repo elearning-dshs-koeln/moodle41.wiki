@@ -21,7 +21,7 @@
 12. in neue-einstellungen.sql "moodle2" durch "elearning" ersetzen
 13. moodle-neue-db ausführen
 14. in Website-Administration->Darstellung->Boost Union->Inhalt->Slider  
-    Animationstyp wechseln speichern und wieder zurück (Die Slides sind nach der Datenbankübernahme defekt)
+    Animationstyp wechseln speichern und wieder zurück (Die Slides sind nach der Datenbankübernahme defekt)  
     ~~die 6 Slider neu hochladen.~~  
     ~~Sie befinden sich im Dialog "Dateiauswahl" bei "website" (slide1.. bis slide6..)~~  
 15. ~~Startseite wiederherstellen~~  
